@@ -1,6 +1,6 @@
-version=2.2.4
+version=2.2.5
 url=https://1drv.ms/u/c/3a52c655bc411976/IQDfvFiXivWLT5rxrB2w7bJJAScds_Hw3nfGyWy5fhlTkIc?e=kzh4mt
-url_arm64-v8a=https://1drv.ms/u/c/3a52c655bc411976/IQCnxwz-BhGfTJ2YeCccNzCKAfn1DdAIL-_4LTnFhJKL8EE?e=g9elnc
-url_armeabi-v7a=https://1drv.ms/u/c/3a52c655bc411976/IQA3tolUFnlNSqGxVh_-ffaJAfEdC7CeRrGPJGJ_pu5R0cQ?e=uaJoXU
-url_x86_64=https://1drv.ms/u/c/3a52c655bc411976/IQCZV4uj7QS2T7HBCrSbLGF9AarWy3MWhM-k0GTvzcBwzH8?e=KQDhEz
-url_x86=https://1drv.ms/u/c/3a52c655bc411976/IQAKqJNUM07kSaxdy9CjVqzzAcpbqiBzCLUAz3_1_Y20J7g?e=hvlP7n
+url_arm64-v8a=https://1drv.ms/u/c/3a52c655bc411976/IQDzLemXIVH0QYB975UssqS-Ae_02SPIo0-fHPxnCMuq82Y?e=z7yBi5
+url_armeabi-v7a=https://1drv.ms/u/c/3a52c655bc411976/IQCQb3SbfcU3QIlYyy8b70EVAUys1KPr7gcTP4IcR_WqU94?e=SEMJoQ
+url_x86_64=https://1drv.ms/u/c/3a52c655bc411976/IQBwxcRgOizrRoywyK1cWSZCAdVWQ7V2_1QtARJ8pv1QYHU?e=rU6VUs
+url_x86=https://1drv.ms/u/c/3a52c655bc411976/IQBNZyDGaF4_Tbsn96fn_O_sATQrDhv6unCievEaayxI0tU?e=aY71qF
